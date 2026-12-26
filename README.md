@@ -1,6 +1,6 @@
 ## NFC Card - Short desctiption
 
-This NFC card was created using hack club's advent program tutorial. Its perfect for use as a digital business card, sharing web links, and much more. Designing and making it was moderately challenging. I hope you like the design, I spent a lot of time thinking about what to put on it.
+This NFC card was created using hack club's advent program tutorial. Its perfect for use as a digital business card, sharing web links, and much more. Designing and making it was moderately challenging. I hope you like the design, I spent a lot of time thinking about what to put on it. I chose a topographic pattern to give the card a unique and modern appearance.
 
 ## Technical information
 
